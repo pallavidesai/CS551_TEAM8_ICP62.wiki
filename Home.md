@@ -1,4 +1,6 @@
 In this document I have attached screenshots of installations completed.
+Tools and softwares which are necessary for our forthcoming projects are successfully installed.
+Below is the list of those tools along with image of their versions.
 
 1) Below is screenshot of Android Studio
 
