@@ -9,7 +9,7 @@ Below I have attached screenshots of web page.
 
 1) Plane GUI Page
 
-https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/GUIBasic.PNG
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/GUIBasic.PNG)
 
 2) State:MO City:Kansas
 
@@ -40,6 +40,6 @@ Logic:
 
 5) CSS is written for table , button. Below is screenshot illustrating that.
 
-https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/TableCss.PNG 
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/TableCss.PNG )
 
   
