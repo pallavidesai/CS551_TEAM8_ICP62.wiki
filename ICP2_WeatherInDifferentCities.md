@@ -33,7 +33,7 @@ Below I have attached screenshots of web page.
 
 1) We are taking state name and city name from Input text boxes by using document.getElementById.
 
-https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/ViewHTMLComment.PNG
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/ViewHTMLComment.PNG)
 
 2) We are passing these Javascript variables to URL which is redirected to JSON.
 
@@ -43,7 +43,7 @@ https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/Vie
 
 4) In html simple table with css is created and the array which is being passed by scope is displayed.
 
-https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/ViewHTMLComment.PNG
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/ViewHTMLComment.PNG)
 
 5) CSS is written for table , button. Below is screenshot illustrating that.
 
@@ -51,7 +51,7 @@ https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/Vie
 ![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/buttonCSS.PNG)
 
 ### CSS for table
-https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/TableCss.PNG
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/TableCss.PNG)
 
 ## Conclusion
 
