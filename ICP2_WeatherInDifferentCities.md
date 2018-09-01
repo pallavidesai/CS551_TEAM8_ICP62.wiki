@@ -23,23 +23,29 @@ Below I have attached screenshots of web page.
 Main logic and the data objects that constitute to the main functionality is Module.
 Below i have attached screenshot of it.
 
-![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/Module%26Controller.PNG)
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/ModuleWithComments.PNG)
 
 Logic:
 1) We are taking state name and city name from Input text boxes by using document.getElementById.
 
-2) We are passing these Javascript variables to URL which is redirected to JSON.
+https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/ViewHTMLComment.PNG
 
-3) Using $http.get we are retrieving it and required object is fetched and stored in an array and is being passed to with the help of controller.
+2) We are passing these Javascript variables to URL which is redirected to JSON.
 
 ![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/Module%26Controller.PNG)
 
+3) Using $http.get we are retrieving it and required object is fetched and stored in an array and is being passed to with the help of controller.
+
 4) In html simple table with css is created and the array is which is being passed is displayed.
 
-![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/View.PNG)
+https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/ViewHTMLComment.PNG
 
 5) CSS is written for table , button. Below is screenshot illustrating that.
 
-![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/TableCss.PNG )
+CSS for Button
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/buttonCSS.PNG)
+
+CSS for table
+https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP2/Documents/TableCss.PNG
 
   
