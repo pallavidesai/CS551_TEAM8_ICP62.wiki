@@ -26,7 +26,11 @@ https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=d645
 
 # Result:
 
+* GUI page 1: Burger as search key.
+
 ![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP3/document/GUI1.PNG)
+
+* GUI page 2: Sandwich as search key.
 
 ![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP3/document/GUI2.PNG)
 
