@@ -35,3 +35,30 @@ https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=d645
 ![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP3/document/GUI2.PNG)
 
 # Approach
+
+1) When user enters search string in input box provided and clicks submit button "getInfo" function is called.
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP3/document/body.PNG)
+
+2) Using ng-model input value is fetched from html to script using $scope and is then passed to url as search keyword.
+   http.get request return json value. Calorie info and  serving weight info is traced in json and is passed to html <p> 
+   using $scope.It is displayed in bootstrap division.
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP3/document/calorieGet.PNG)
+
+3) Using ng-model input value which is fetched from html to script using $scope and is then passed to text to speech url 
+   as shown below.
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP3/document/audio.PNG)
+
+4) Angular JS and bootstrap is included as shown below.
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP3/document/bootstrap.PNG)
+
+5) Styling for button and input text field is done using CSS.
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP3/document/css.PNG)
+
+
+
+
