@@ -59,6 +59,13 @@ https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=d645
 
 ![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP3/document/css.PNG)
 
+# Conclusion
 
+Web page is developed with angular JS and bootstrap framework. It takes any food name as search string and gives calorie info of that food and converts text to speech of search string.  
 
+# References
+
+1) Example code provided in the class.
+2) Stack Overflow
+3) W3SChools.
 
