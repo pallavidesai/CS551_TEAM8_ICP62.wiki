@@ -18,7 +18,7 @@ Lab ID: 8-2
 
 ### URL-1
 
-https://api.nutritionix.com/v1_1/search/“search string”?results=0:1&fields=*&appId=2a19de89&appKey=5eb41166e105449887b4ad83bdfb3aa0
+https://api.nutritionix.com/v1_1/search/“search string”&results=0:1&fields=*&appId=2a19de89&appKey=5eb41166e105449887b4ad83bdfb3aa0
 
 ### URL-2
 
