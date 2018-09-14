@@ -1,0 +1,39 @@
+# Answers for questions asked in class:
+
+## Differentiate –Linear, Framed, Relative & Constrained layouts.
+
+### Linear Layout:
+
+Linear layout is designed to placing controls one by one in a single row or column i.e in either horizontal or vertical layout. 
+This is convenient layout method for creating forms.
+
+### Relative Layout:
+
+Relative Layout is designed to place controls in relation to each other. 
+We can set a control to be positioned “above” or “below” or “to the left of” or “to the right of” another control, referred to by its unique identifier. 
+
+### Framed Layout:
+
+Frame Layout to load child one above another, like cards inside a frame, we can place one above another or anywhere inside the frame.Placeholder on screen that can be display in one view.
+
+### Constrained Layout
+
+Constraint Layout is like Relative Layout but in this it uses relations to position widgets and also to size widgets.
+It also has additional flexibility. Constraint Layout is designed to optimize and flatten the view hierarchy of layouts by applying some rules to each view to avoid nesting.
+
+## Differentiate –implicit and explicit intent. 
+
+### Explicit Intent:
+ 
+Explicit intent names the component.It is used to call fixed component when you do not want to give user that control to call whatever he/she needs.If developer specifically know which component to call explicit intent is used.
+
+### Implicit Intent: 
+
+Implicit Intents have not specified a component.Here Android system searches for all the options which are registered for specific action and user gets to choose which component to be called.
+
+## Do the android apps have main()?
+
+There is no "main()" method to be written for android by developer.But like main() method in java there is the Android framework class android.app.ActivityThread.
+The main entry point to the execution of the application is encapsulated within the framework.
+Dalvik Virtual Machine is designed to find a class which is a subclass of Activity and which is set as a LAUNCHER to start the execution of the application from its onCreate() method, so there is no need of a main() method to be written by developer specifically.
+
