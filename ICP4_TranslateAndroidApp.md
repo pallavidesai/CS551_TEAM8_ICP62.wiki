@@ -1,3 +1,11 @@
+`**Name: Pallavi Desai**`
+
+`**Class ID: 62**`
+
+`**Team: 8**`
+
+`**Lab ID: 8-2**`
+
 # Answers for questions asked in class:
 
 ## Differentiate –Linear, Framed, Relative & Constrained layouts.
