@@ -1,10 +1,16 @@
-`**Name: Pallavi Desai**`
+**Name: Pallavi Desai**
 
-`**Class ID: 62**`
+**Class ID: 62**
 
-`**Team: 8**`
+**Team: 8**
 
-`**Lab ID: 8-2**`
+**Lab ID: 8-2**
+
+# ICP4
+
+## Problem Statement
+
+Create an android app that takes username and password and do validation.Provide translate activity so that the user will be able to select any two of the available languages one as his source and the other as the target language to be translated to.Create a logout button in translate page to take back the user to login page.
 
 # Answers for questions asked in class:
 
@@ -44,12 +50,6 @@ Implicit Intents have not specified a component.Here Android system searches for
 There is no "main()" method to be written for android by developer.But like main() method in java there is the Android framework class android.app.ActivityThread.
 The main entry point to the execution of the application is encapsulated within the framework.
 Dalvik Virtual Machine is designed to find a class which is a subclass of Activity and which is set as a LAUNCHER to start the execution of the application from its onCreate() method, so there is no need of a main() method to be written by developer specifically.
-
-# ICP4
-
-## Problem Statement
-
-Create an android app that takes username and password and do validation.Provide translate activity so that the user will be able to select any two of the available languages one as his source and the other as the target language to be translated to.Create a logout button in translate page to take back the user to login page.
 
 
 
