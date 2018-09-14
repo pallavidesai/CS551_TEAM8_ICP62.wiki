@@ -41,9 +41,9 @@ Dalvik Virtual Machine is designed to find a class which is a subclass of Activi
 
 ## Problem Statement
 
- 1.Change the login username and password validation to your name and password.
+Create an android app that takes username and password and do validation.Provide translate activity so that the user will be able to select any two of the available languages one as his source and the other as the target language to be translated to.Create a logout button in translate page to take back the user to login page.
 
- 2.Change the Translate activity so that the user will be able to select any two of the available languages one as his source and the other as the target language to be translated to.
 
- 3.Create a logout button in translate page to take back the user to login page.
+***
+
 
