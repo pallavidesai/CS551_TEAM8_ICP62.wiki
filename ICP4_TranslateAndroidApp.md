@@ -37,3 +37,13 @@ There is no "main()" method to be written for android by developer.But like main
 The main entry point to the execution of the application is encapsulated within the framework.
 Dalvik Virtual Machine is designed to find a class which is a subclass of Activity and which is set as a LAUNCHER to start the execution of the application from its onCreate() method, so there is no need of a main() method to be written by developer specifically.
 
+# ICP4
+
+## Problem Statement
+
+ 1.Change the login username and password validation to your name and password.
+
+ 2.Change the Translate activity so that the user will be able to select any two of the available languages one as his source and the other as the target language to be translated to.
+
+ 3.Create a logout button in translate page to take back the user to login page.
+
