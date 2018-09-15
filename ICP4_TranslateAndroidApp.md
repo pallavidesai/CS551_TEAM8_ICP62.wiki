@@ -34,6 +34,15 @@ After that request is being prepared and API is sent to http client.Once we get 
 
 ![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP4/documents/TranslateResult.PNG)
 
+Code snippet below shows how UI elements are set in android XML.Its pretty straight.Spinner properties are set as shown below.
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP4/documents/SpinnerXML.PNG)
+
+In below code snippet we can see how Edittext element which are being used in login page are designed using XML.
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP4/documents/Loginxml.PNG)
+ 
+
 
 # Answers for questions asked in class:
 
