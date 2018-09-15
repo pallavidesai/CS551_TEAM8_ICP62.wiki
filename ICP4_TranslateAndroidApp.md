@@ -12,6 +12,29 @@
 
 Create an android app that takes username and password and do validation.Provide translate activity so that the user will be able to select any two of the available languages one as his source and the other as the target language to be translated to.Create a logout button in translate page to take back the user to login page.
 
+## Approach
+
+Activity is an application component that provides a screen with which users can interact in order to do some tasks.
+Translate app includes two activity.
+
+### Login Activity:
+
+Username and password is fetched from EditTest using findViewByID and are converted into strings and validation is made using "equals".If validation is successful instance of intent is created. Intents are used to signal to the Android system that a certain event has occurred.Task which has to performed is specified inside it i.e "LoginActivity.this, TranslateActivity.class" . Method startActivity() is called which will start instance of intent.Hence will be redirected to translate page.
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP4/documents/LoginActivity.PNG)
+
+### Translate Activity:
+
+There is a spinner in UI which user has to select. Once user press translate button translateText() function is called. Spinner value is fetched using spinner.getSelectedItem() and is converted to string and is being passed to API accordingly.
+
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP4/documents/GettingSpinnerValue.PNG)
+
+After that request is being prepared and API is sent to http client.Once we get response from URL onResponse() will be called where we will get JSON object and we will convert it to string and put it to outputTextView.
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP4/documents/TranslateResult.PNG)
+
+
 # Answers for questions asked in class:
 
 ## Differentiate –Linear, Framed, Relative & Constrained layouts.
@@ -50,6 +73,7 @@ Implicit Intents have not specified a component.Here Android system searches for
 There is no "main()" method to be written for android by developer.But like main() method in java there is the Android framework class android.app.ActivityThread.
 The main entry point to the execution of the application is encapsulated within the framework.
 Dalvik Virtual Machine is designed to find a class which is a subclass of Activity and which is set as a LAUNCHER to start the execution of the application from its onCreate() method, so there is no need of a main() method to be written by developer specifically.
+
 
 
 
