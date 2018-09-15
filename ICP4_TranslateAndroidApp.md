@@ -41,6 +41,33 @@ Code snippet below shows how UI elements are set in android XML.Its pretty strai
 In below code snippet we can see how Edittext element which are being used in login page are designed using XML.
 
 ![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP4/documents/Loginxml.PNG)
+
+### Logout
+
+I created a menu item "logout" which is inflated on creation of menu which will be created on creation.
+On logout button is click action logout() is called which creates a intent instance and it will define transition form translate activity to login activity.
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP4/documents/LogoutActivity.PNG) 
+
+## Result
+
+Login Page:
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP4/documents/login.PNG)
+
+Translate Page: With spinner
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP4/documents/spinner.PNG)
+
+Translate Page
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP4/documents/convertion.PNG)
+
+Logout icon
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP4/documents/logout.PNG)
+
+
  
 
 
