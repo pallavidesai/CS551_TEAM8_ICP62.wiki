@@ -52,6 +52,20 @@ Shows my current location along with Map Coordinates.
 
 ![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP5/documents/output.jpg)
 
+Along with it we have to update our code with our new API in following files
+
+* Gradle.properties
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP5/documents/gradle.PNG)
+
+* Android manifest xml file
+
+https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP5/documents/AndroidManifest.PNG
+
+* google map api xml file
+
+https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP5/documents/Googlemapsapi.PNG
+
 # References
 
 * Source Code given for ICP
