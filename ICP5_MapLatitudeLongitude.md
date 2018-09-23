@@ -41,6 +41,24 @@ Class calls this onMapReady instance when map will be ready.Then we check if our
 Then we get current location using GPS_PROVIDER. Then we get longitude and latitude using location manager.Then we add that to marker.
 
 ![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP5/documents/Marker.PNG)
+
+Output:
+
+First page that has Display Location button.
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP5/documents/output2.jpg)
+
+Shows my current location along with Map Coordinates.
+
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP5/documents/output.jpg)
+
+# References
+
+* Source Code given for ICP
+* https://gis.stackexchange.com/questions/92085/google-maps-marker-is-not-getting-displayed
+
+
+
  
 
 
