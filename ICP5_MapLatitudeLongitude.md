@@ -60,11 +60,11 @@ Along with it we have to update our code with our new API in following files
 
 * Android manifest xml file
 
-https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP5/documents/AndroidManifest.PNG
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP5/documents/AndroidManifest.PNG)
 
 * google map api xml file
 
-https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP5/documents/Googlemapsapi.PNG
+![](https://github.com/pallavidesai/CS551_TEAM8_ICP62/blob/master/ICP5/documents/Googlemapsapi.PNG)
 
 # References
 
